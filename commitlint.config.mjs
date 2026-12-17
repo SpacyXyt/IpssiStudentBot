@@ -1,0 +1,9 @@
+export default {
+  extends: ['@commitlint/config-conventional'],
+  rules: {
+    'header-max-length': [2, 'always', 100],
+    'type-empty': [2, 'never'],
+    'subject-empty': [2, 'never'],
+    'type-case': [2, 'always', 'lower-case'],
+  },
+};
