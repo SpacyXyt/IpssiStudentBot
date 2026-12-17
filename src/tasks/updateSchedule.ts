@@ -1,5 +1,5 @@
 import type { Client } from 'discord.js';
-import { Settings } from '../config/Settings';
+import { Settings } from '../config/Settings.js';
 
 export async function updateSchedule(client: Client) {
   if (!Settings.schedule.enabled) return;

@@ -1,7 +1,5 @@
-import { Command } from '../types/Command';
+import { Command } from '../types/Command.js';
 
 const commands = new Map<string, Command>();
-
-commands.set();
 
 export default commands;

@@ -1,4 +1,4 @@
-import { settingsRepository } from '../repositories/settings.repository';
+import { settingsRepository } from '../repositories/settings.repository.js';
 
 const defaults = {
   'schedule.channelId': '',

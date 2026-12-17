@@ -5,7 +5,7 @@ export const app = express();
 
 app.use(express.json());
 
-app.get('/api/status', (req, res) => {
+app.get('/api/status', (_, res) => {
   res.json({
     online: true,
     uptime: process.uptime(),
@@ -17,7 +17,7 @@ const frontendPath = path.resolve('frontend/dist');
 if (process.env.NODE_ENV === 'production') {
   app.use(express.static(frontendPath));
 
-  app.get('/{*splat}', (req, res) => {
+  app.get('/{*splat}', (_, res) => {
     res.sendFile(path.join(frontendPath, 'index.html'));
   });
 }
