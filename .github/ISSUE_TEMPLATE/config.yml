@@ -1,6 +1,10 @@
 blank_issues_enabled: false
 
 contact_links:
+  - name: Community Discussions
+    url: https://github.com/SpacyXyt/IpssiStudentBot/discussions
+    about: Ask questions, share ideas and discuss the project.
+
   - name: Security Vulnerability
     url: https://github.com/SpacyXyt/IpssiStudentBot/security/advisories/new
     about: Report security vulnerabilities privately.
