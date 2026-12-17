@@ -1,0 +1,37 @@
+changelog:
+  exclude:
+    labels:
+      - skip-changelog
+
+  categories:
+    - title: Breaking Changes
+      labels:
+        - 'pr: breaking change'
+
+    - title: New Features
+      labels:
+        - 'type: feature'
+
+    - title: Bug Fixes
+      labels:
+        - 'type: bug'
+
+    - title: Security Improvements
+      labels:
+        - 'type: security'
+
+    - title: Performance Improvements
+      labels:
+        - 'type: performance'
+
+    - title: Documentation
+      labels:
+        - 'type: documentation'
+
+    - title: Dependencies
+      labels:
+        - dependencies
+
+    - title: Other Changes
+      labels:
+        - '*'
