@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/SpacyXyt/IpssiStudentBot/actions/workflows/ci.yml/badge.svg)](https://github.com/SpacyXyt/IpssiStudentBot/actions/workflows/ci.yml)
 ![Version](https://img.shields.io/github/package-json/v/SpacyXyt/IpssiStudentBot)
-![License](https://img.shields.io/badge/license-ISC-blue)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 ![Issues](https://img.shields.io/github/issues/SpacyXyt/IpssiStudentBot)
 ![Pull Requests](https://img.shields.io/github/issues-pr/SpacyXyt/IpssiStudentBot)
 ![Contributors](https://img.shields.io/github/contributors/SpacyXyt/IpssiStudentBot)
@@ -141,4 +141,5 @@ officially affiliated with IPSSI.
 
 ## License
 
-ISC
+This project is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
