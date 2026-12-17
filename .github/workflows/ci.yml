@@ -1,0 +1,64 @@
+name: Continuous Integration
+
+on:
+  push:
+    branches:
+      - Release
+      - Develop
+  pull_request:
+    branches:
+      - Release
+      - Develop
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    name: Code Quality
+    runs-on: ubuntu-latest
+
+    env:
+      HUSKY: 0
+      NODE_ENV: test
+      DATABASE_URL: mysql://test:test@localhost:3306/ipssi_test
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 12.29.0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Generate Prisma Client
+        run: pnpm exec prisma7 generate
+
+      - name: ESLint
+        run: pnpm lint
+
+      - name: Prettier
+        run: pnpm format:check
+
+      - name: TypeScript
+        run: pnpm typecheck
+
+      - name: Unit Tests
+        run: pnpm test --passWithNoTests
+
+      - name: Build Frontend
+        run: pnpm build:web

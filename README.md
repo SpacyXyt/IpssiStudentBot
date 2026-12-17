@@ -1,5 +1,6 @@
 # IPSSI Student Bot
 
+[![CI](https://github.com/SpacyXyt/IpssiStudentBot/actions/workflows/ci.yml/badge.svg)](https://github.com/SpacyXyt/IpssiStudentBot/actions/workflows/ci.yml)
 ![Version](https://img.shields.io/github/package-json/v/SpacyXyt/IpssiStudentBot)
 ![License](https://img.shields.io/badge/license-ISC-blue)
 ![Issues](https://img.shields.io/github/issues/SpacyXyt/IpssiStudentBot)
