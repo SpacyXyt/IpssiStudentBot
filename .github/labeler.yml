@@ -1,0 +1,67 @@
+'scope: bot':
+  - changed-files:
+      - any-glob-to-any-file:
+          - 'src/commands/**'
+          - 'src/events/**'
+          - 'src/handlers/**'
+          - 'src/tasks/**'
+          - 'src/client.ts'
+          - 'src/bootstrap.ts'
+
+'scope: frontend':
+  - changed-files:
+      - any-glob-to-any-file: 'frontend/**'
+
+'scope: api':
+  - changed-files:
+      - any-glob-to-any-file: 'src/web/**'
+
+'scope: database':
+  - changed-files:
+      - any-glob-to-any-file:
+          - 'prisma/**'
+          - 'src/database/**'
+          - 'src/repositories/**'
+          - 'prisma7.config.ts'
+
+'scope: configuration':
+  - changed-files:
+      - any-glob-to-any-file:
+          - 'src/config/**'
+          - '.env.example'
+
+'scope: ci':
+  - changed-files:
+      - any-glob-to-any-file:
+          - '.github/workflows/**'
+          - '.github/dependabot.yml'
+          - '.github/labeler.yml'
+          - '.github/release.yml'
+
+'scope: dependencies':
+  - changed-files:
+      - any-glob-to-any-file:
+          - 'package.json'
+          - 'frontend/package.json'
+          - 'pnpm-lock.yaml'
+          - 'pnpm-workspace.yaml'
+
+'type: documentation':
+  - changed-files:
+      - any-glob-to-any-file:
+          - '**/*.md'
+          - 'LICENSE'
+          - 'docs/**'
+
+'type: testing':
+  - changed-files:
+      - any-glob-to-any-file:
+          - 'tests/**'
+          - '**/*.test.ts'
+          - '**/*.spec.ts'
+          - 'vitest.config.ts'
+
+'pr: release':
+  - all:
+      - base-branch: '^Release$'
+      - head-branch: '^Develop$'
