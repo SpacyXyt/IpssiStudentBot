@@ -131,12 +131,8 @@ IpssiStudentBot/
 
 Contributions are welcome!
 
-You can contribute by:
-
-- Reporting bugs
-- Suggesting new features
-- Improving documentation
-- Submitting pull requests
+Please read our [Contributing Guidelines](CONTRIBUTING.md)
+before submitting an issue or a pull request.
 
 ## Disclaimer
 
