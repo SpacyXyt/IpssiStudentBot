@@ -1,0 +1,41 @@
+# Default project owner
+* @SpacyXyt
+
+# Discord bot
+/src/commands/ @SpacyXyt
+/src/events/ @SpacyXyt
+/src/handlers/ @SpacyXyt
+/src/tasks/ @SpacyXyt
+
+# Business logic
+/src/services/ @SpacyXyt
+/src/repositories/ @SpacyXyt
+
+# Database
+/src/database/ @SpacyXyt
+/prisma/ @SpacyXyt
+
+# Configuration
+/src/config/ @SpacyXyt
+/.env.example @SpacyXyt
+
+# Web application
+/frontend/ @SpacyXyt
+/src/web/ @SpacyXyt
+
+# Testing
+/tests/ @SpacyXyt
+
+# Dependencies
+/package.json @SpacyXyt
+/pnpm-lock.yaml @SpacyXyt
+/pnpm-workspace.yaml @SpacyXyt
+
+# GitHub configuration and security
+/.github/ @SpacyXyt
+/.github/CODEOWNERS @SpacyXyt
+/SECURITY.md @SpacyXyt
+/LICENSE @SpacyXyt
+
+# Documentation
+/*.md @SpacyXyt
