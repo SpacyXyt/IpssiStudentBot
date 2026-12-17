@@ -10,7 +10,7 @@
     "build:web": "pnpm --dir frontend build",
     "start": "cross-env NODE_ENV=production tsx src/index.ts",
     "lint": "pnpm lint:bot && pnpm lint:web",
-    "lint:bot": "eslint src",
+    "lint:bot": "eslint src tests vitest.config.ts",
     "lint:web": "pnpm --dir frontend lint",
     "lint:fix": "eslint src --fix && pnpm --dir frontend exec eslint . --fix",
     "format": "prettier --write .",
@@ -18,7 +18,11 @@
     "typecheck": "pnpm typecheck:bot && pnpm typecheck:web",
     "typecheck:bot": "tsc --noEmit",
     "typecheck:web": "pnpm --dir frontend exec tsc -b",
-    "check": "pnpm lint && pnpm format:check && pnpm typecheck",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:ui": "vitest --ui",
+    "test:coverage": "vitest run --coverage",
+    "check": "pnpm lint && pnpm format:check && pnpm typecheck && pnpm test",
     "prepare": "husky"
   },
   "keywords": [],
@@ -45,6 +49,8 @@
     "@prisma/prisma7": "^7.10.1",
     "@types/express": "^5.0.6",
     "@types/node": "^26.6.12",
+    "@vitest/coverage-v8": "^5.1.2",
+    "@vitest/ui": "^5.1.2",
     "concurrently": "^10.1.0",
     "cross-env": "^10.1.0",
     "eslint": "^10.17.0",
@@ -53,6 +59,7 @@
     "prettier": "^3.10.3",
     "prisma": "^7.10.1",
     "typescript": "~6.0.3",
-    "typescript-eslint": "^8.76.0"
+    "typescript-eslint": "^8.76.0",
+    "vitest": "^5.1.2"
   }
 }
