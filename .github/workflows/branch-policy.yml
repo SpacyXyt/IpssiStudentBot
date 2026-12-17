@@ -1,0 +1,37 @@
+name: Branch Policy
+
+on:
+  pull_request:
+    branches:
+      - Release
+      - Develop
+    types:
+      - opened
+      - reopened
+      - synchronize
+      - edited
+
+permissions:
+  contents: read
+
+jobs:
+  branch-policy:
+    name: Branch Policy
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Validate source branch
+        env:
+          BASE_BRANCH: ${{ github.base_ref }}
+          HEAD_BRANCH: ${{ github.head_ref }}
+          HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name }}
+          BASE_REPO: ${{ github.repository }}
+        run: |
+          if [ "$BASE_BRANCH" = "Release" ]; then
+            if [ "$HEAD_BRANCH" != "Develop" ] || [ "$HEAD_REPO" != "$BASE_REPO" ]; then
+              echo "::error::Release only accepts pull requests from the official Develop branch."
+              exit 1
+            fi
+          fi
+
+          echo "Branch policy validated."
