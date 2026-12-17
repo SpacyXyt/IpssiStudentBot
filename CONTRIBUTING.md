@@ -5,6 +5,11 @@ Thank you for your interest in contributing to IPSSI Student Bot!
 All contributions are welcome, whether you are fixing bugs,
 adding features or improving documentation.
 
+## Code of Conduct
+
+All contributors must follow our
+[Code of Conduct](CODE_OF_CONDUCT.md).
+
 ## Getting Started
 
 1. Fork the repository.
