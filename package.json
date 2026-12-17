@@ -8,14 +8,21 @@
     "dev:bot": "tsx watch src/index.ts",
     "dev:web": "pnpm --dir frontend dev",
     "build:web": "pnpm --dir frontend build",
-    "start": "cross-env NODE_ENV=production tsx src/index.ts"
+    "start": "cross-env NODE_ENV=production tsx src/index.ts",
+    "lint": "pnpm lint:bot && pnpm lint:web",
+    "lint:bot": "eslint src",
+    "lint:web": "pnpm --dir frontend lint",
+    "lint:fix": "eslint src --fix && pnpm --dir frontend exec eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check": "pnpm lint && pnpm format:check",
+    "prepare": "husky"
   },
   "keywords": [],
   "author": "YutoTV - Devlynx (devlynx.fr)",
   "type": "module",
   "license": "ISC",
   "dependencies": {
-    "@eslint/js": "^10.0.1",
     "@prisma/adapter-mariadb": "^7.10.1",
     "@prisma/client": "^7.10.1",
     "discord.js": "^14.28.1",
@@ -29,10 +36,20 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
     "@prisma/prisma7": "^7.10.1",
     "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
     "concurrently": "^10.1.0",
     "cross-env": "^10.1.0",
-    "prisma": "^7.10.1"
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "globals": "^17.15.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.7.0",
+    "prettier": "^3.10.3",
+    "prisma": "^7.10.1",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.76.0"
   }
 }

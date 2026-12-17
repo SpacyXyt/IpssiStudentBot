@@ -1,7 +1,6 @@
-import { BsSearch } from "react-icons/bs";
+import { BsSearch } from 'react-icons/bs';
 
 export default function App() {
-
   return (
     <div>
       <nav className="navbar">

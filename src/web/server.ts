@@ -8,7 +8,7 @@ app.use(express.json());
 app.get('/api/status', (req, res) => {
   res.json({
     online: true,
-    uptime: process.uptime()
+    uptime: process.uptime(),
   });
 });
 
@@ -23,5 +23,5 @@ if (process.env.NODE_ENV === 'production') {
 }
 
 export function startWebServer(port = 3000) {
-  return app.listen(port, _ => {});
+  return app.listen(port, (_) => {});
 }

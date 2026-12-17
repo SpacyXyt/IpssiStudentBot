@@ -9,7 +9,7 @@ export const settingsRepository = {
     return prisma.setting.upsert({
       where: { key },
       update: { value },
-      create: { key, value }
+      create: { key, value },
     });
-  }
+  },
 };

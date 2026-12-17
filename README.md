@@ -1,4 +1,3 @@
-
 # IPSSI Student Bot
 
 ![Version](https://img.shields.io/github/package-json/v/SpacyXyt/IpssiStudentBot)
@@ -9,8 +8,8 @@
 ![Stars](https://img.shields.io/github/stars/SpacyXyt/IpssiStudentBot)
 
 An open-source Discord bot designed to improve the student
-experience at IPSSI Unofficial Discord by centralizing 
-schedules, notifications, student verification and community 
+experience at IPSSI Unofficial Discord by centralizing
+schedules, notifications, student verification and community
 tools.
 
 ## Features
@@ -67,12 +66,12 @@ pnpm install
 Copy `.env.example` to `.env` and configure the following
 environment variables:
 
-| Variable | Description |
-|---|---|
-| NODE_ENV | Application environment |
-| LOG_LEVEL | Application logging level |
-| DISCORD_TOKEN | Discord bot token |
-| DATABASE_URL | MariaDB connection URL |
+| Variable      | Description               |
+| ------------- | ------------------------- |
+| NODE_ENV      | Application environment   |
+| LOG_LEVEL     | Application logging level |
+| DISCORD_TOKEN | Discord bot token         |
+| DATABASE_URL  | MariaDB connection URL    |
 
 Never commit your `.env` file or share your Discord token.
 

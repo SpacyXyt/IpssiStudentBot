@@ -6,7 +6,7 @@ const defaults = {
   'schedule.enabled': true,
   'schedule.interval': 60_000,
   'bot.maintenance': false,
-  'calendar.url': ''
+  'calendar.url': '',
 };
 
 type SettingsMap = typeof defaults;
@@ -20,19 +20,19 @@ export class Settings {
       channelId: this.get('schedule.channelId'),
       messageId: this.get('schedule.messageId'),
       enabled: this.get('schedule.enabled'),
-      interval: this.get('schedule.interval')
+      interval: this.get('schedule.interval'),
     };
   }
 
   static get bot() {
     return {
-      maintenance: this.get('bot.maintenance')
+      maintenance: this.get('bot.maintenance'),
     };
   }
 
   static get calendar() {
     return {
-      url: this.get('calendar.url')
+      url: this.get('calendar.url'),
     };
   }
 
@@ -40,10 +40,7 @@ export class Settings {
     return this.values[key];
   }
 
-  static async set<K extends SettingsKey>(
-    key: K,
-    value: SettingsMap[K]
-  ): Promise<void> {
+  static async set<K extends SettingsKey>(key: K, value: SettingsMap[K]): Promise<void> {
     await settingsRepository.set(key, JSON.stringify(value));
 
     this.values[key] = value;

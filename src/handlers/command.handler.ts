@@ -2,7 +2,6 @@ import { MessageFlags, type ChatInputCommandInteraction } from 'discord.js';
 import logger from '../utils/logger.js';
 import commands from '../commands/index.js';
 
-
 async function handleCommand(interaction: ChatInputCommandInteraction) {
   const command = commands.get(interaction.commandName);
 

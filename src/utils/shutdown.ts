@@ -6,7 +6,7 @@ async function shutdown() {
   try {
     await client.destroy();
   } finally {
-    await prisma.$disconnect();  
+    await prisma.$disconnect();
   }
   logger.info('Discord client and Prisma closed.');
 }

@@ -1,4 +1,3 @@
-
 # Contributing to IPSSI Student Bot
 
 Thank you for your interest in contributing to IPSSI Student Bot!
@@ -24,15 +23,15 @@ Follow the README instructions to configure and run the project.
 
 ## Branch Strategy
 
-| Branch | Purpose |
-|---|---|
-| Release | Stable production version |
-| Develop | Development and integration |
-| feature/* | New features |
-| fix/* | Bug fixes |
-| docs/* | Documentation |
-| refactor/* | Code improvements |
-| hotfix/* | Critical production fixes |
+| Branch     | Purpose                     |
+| ---------- | --------------------------- |
+| Release    | Stable production version   |
+| Develop    | Development and integration |
+| feature/*  | New features                |
+| fix/*      | Bug fixes                   |
+| docs/*     | Documentation               |
+| refactor/* | Code improvements           |
+| hotfix/*   | Critical production fixes   |
 
 Always create your working branch from Develop.
 
@@ -46,18 +45,18 @@ git switch -c feature/my-feature upstream/Develop
 
 This project follows the Conventional Commits specification.
 
-| Prefix | Description |
-|---|---|
-| feat | New feature |
-| fix | Bug fix |
-| docs | Documentation |
-| refactor | Code refactoring |
-| test | Tests |
-| style | Code formatting |
-| chore | Maintenance |
-| perf | Performance improvements |
-| ci | Continuous integration |
-| build | Build system |
+| Prefix   | Description              |
+| -------- | ------------------------ |
+| feat     | New feature              |
+| fix      | Bug fix                  |
+| docs     | Documentation            |
+| refactor | Code refactoring         |
+| test     | Tests                    |
+| style    | Code formatting          |
+| chore    | Maintenance              |
+| perf     | Performance improvements |
+| ci       | Continuous integration   |
+| build    | Build system             |
 
 Examples:
 

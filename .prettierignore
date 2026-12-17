@@ -1,0 +1,11 @@
+node_modules/
+dist/
+frontend/dist/
+coverage/
+src/generated/
+pnpm-lock.yaml
+prisma/migrations/
+.agents/
+.claude/
+.windsurf/
+skills-lock.json
