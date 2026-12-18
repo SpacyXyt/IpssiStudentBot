@@ -5,11 +5,14 @@ const envSchema = z.object({
   NODE_ENV: z.enum(['development', 'production', 'test']),
   LOG_LEVEL: z.enum(['trace', 'debug', 'info', 'warn', 'error', 'fatal', 'silent']),
   DISCORD_TOKEN: z.string().trim().min(1),
-  DATABASE_URL: z
-    .url({
-      protocol: /^mysql$/,
-    })
-    .min(8),
+  DISCORD_CLIENT_ID: z.string().regex(/^\d{17,20}$/),
+  DATABASE_URL: z.url({ protocol: /^mysql$/ }).min(8),
+
+  SMTP_HOST: z.string().trim().min(1),
+  SMTP_PORT: z.coerce.number().int().positive(),
+  SMTP_USER: z.string().trim().min(1),
+  SMTP_PASS: z.string().min(1),
+  SMTP_FROM: z.string().trim().min(1),
 });
 
 const result = envSchema.safeParse(process.env);
