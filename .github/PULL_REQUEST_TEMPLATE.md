@@ -1,5 +1,9 @@
 ## Description
 
+> [!IMPORTANT]
+> All contributions must target the `Develop` branch.
+> The `Release` branch is reserved for official releases.
+
 Describe the changes introduced by this pull request.
 
 ## Related Issues
