@@ -16,3 +16,51 @@ model Setting {
   key   String @id
   value String
 }
+
+model Student {
+  clientId    String       @id
+  verified    Boolean   @default(false)
+  firstname   String    @default("")
+  email       String    @default("")
+}
+
+model Guilds {
+  guildId               String    @id
+  name                  String    @default("")
+  contain_bot           Boolean   @default(false)
+  verificationChannel   String    @default("")
+}
+
+model verification_roles {
+  id      Int    @id @default(autoincrement())
+  guildId String @db.VarChar(20)
+  roleId  String @db.VarChar(20)
+
+  @@unique([guildId, roleId])
+  @@index([guildId])
+}
+
+model calendars {
+  id        Int      @id @default(autoincrement())
+  guildId   String   @db.VarChar(20)
+  channelId String   @unique @db.VarChar(20)
+  name      String   @db.VarChar(100)
+  icsUrl    String   @db.VarChar(500)
+  createdAt DateTime @default(now())
+
+  messages calendar_messages[]
+
+  @@index([guildId])
+}
+
+model calendar_messages {
+  id         Int    @id @default(autoincrement())
+  calendarId Int
+  messageId  String @db.VarChar(20)
+  eventKey   String @db.VarChar(64)
+  footer     String @db.VarChar(100)
+
+  calendar calendars @relation(fields: [calendarId], references: [id], onDelete: Cascade)
+
+  @@index([calendarId])
+}

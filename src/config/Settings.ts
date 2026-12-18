@@ -1,12 +1,14 @@
 import { settingsRepository } from '../repositories/settings.repository.js';
 
 const defaults = {
-  'schedule.channelId': '',
-  'schedule.messageId': '',
-  'schedule.enabled': true,
-  'schedule.interval': 60_000,
   'bot.maintenance': false,
   'calendar.url': '',
+  'schedule.channelId': '',
+  'schedule.messageId': '',
+  'schedule.enabled': false,
+  'schedule.interval': 60_000,
+  'verification.channelId': '',
+  'verification.verificationMethod': 'mail',
 };
 
 type SettingsMap = typeof defaults;
