@@ -1,7 +1,12 @@
 import { ChannelType, type Client, DiscordAPIError, RESTJSONErrorCodes } from 'discord.js';
 import { calendarRepository } from '../repositories/calendar.repository.js';
-import logger from '../utils/logger.js';
-import { buildEventEmbed, eventKey, fetchEvents, formatFooter } from './calendar.service.js';
+import logger from './logger.js';
+import {
+  buildEventEmbed,
+  eventKey,
+  fetchEvents,
+  formatFooter,
+} from '../services/CalendarService.js';
 
 export async function syncCalendar(
   client: Client,

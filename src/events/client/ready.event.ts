@@ -3,7 +3,7 @@ import { Events } from 'discord.js';
 import client from '../../client.js';
 import logger from '../../utils/logger.js';
 import { calendarRepository } from '../../repositories/calendar.repository.js';
-import { syncCalendar } from '../../services/calendar.sync.js';
+import { syncCalendar } from '../../utils/CalendarSync.js';
 import { guildRepository } from '../../repositories/guild.repository.js';
 
 client.once(Events.ClientReady, async (readyClient) => {

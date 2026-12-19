@@ -5,6 +5,8 @@ allowBuilds:
   esbuild: true
 
 permissions:
+  '@discordjs/opus':
+    build: true
   '@prisma/engines':
     build: true
   prisma:

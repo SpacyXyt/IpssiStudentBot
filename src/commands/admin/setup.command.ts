@@ -14,8 +14,8 @@ import client from '../../client.js';
 import { guildRepository } from '../../repositories/guild.repository.js';
 import logger from '../../utils/logger.js';
 import { calendarRepository } from '../../repositories/calendar.repository.js';
-import { fetchEvents } from '../../services/calendar.service.js';
-import { syncCalendar } from '../../services/calendar.sync.js';
+import { fetchEvents } from '../../services/CalendarService.js';
+import { syncCalendar } from '../../utils/CalendarSync.js';
 
 const MAX_ROLES = 5;
 

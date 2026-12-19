@@ -1,3 +1,5 @@
+// TODO: Rewrite this file dispatched into the new files created (interactions/*)
+
 import {
   ActionRowBuilder,
   ButtonBuilder,
@@ -14,8 +16,8 @@ import verificationCodeModal, {
   CODE_INPUT_ID,
   CODE_MODAL_ID,
 } from '../embeds/verification-code.modal.js';
-import { checkCode, createCode, isValidSchoolEmail } from '../services/verification.service.js';
-import { sendVerificationMail } from '../services/mail.service.js';
+import { checkCode, createCode, isValidSchoolEmail } from '../services/VerificationService.js';
+import { sendVerificationMail } from '../services/MailService.js';
 import logger from '../utils/logger.js';
 import { guildRepository } from '../repositories/guild.repository.js';
 
