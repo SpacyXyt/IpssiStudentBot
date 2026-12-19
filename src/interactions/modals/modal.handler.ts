@@ -1,12 +1,9 @@
 import { MessageFlags, ModalSubmitInteraction } from 'discord.js';
 import logger from '../../utils/logger.js';
-
-type ModalHandler = (interaction: ModalSubmitInteraction) => Promise<void>;
-
-const modals = new Map<string, ModalHandler>();
+import modalHandlers from './handlers/index.js';
 
 async function handleModal(interaction: ModalSubmitInteraction) {
-  const modal = modals.get(interaction.customId);
+  const modal = modalHandlers.get(interaction.customId);
 
   if (!modal) {
     logger.warn(`Unknown Modal: ${interaction.customId}`);

@@ -1,12 +1,9 @@
 import { ButtonInteraction, MessageFlags } from 'discord.js';
 import logger from '../../utils/logger.js';
-
-type ButtonHandler = (interaction: ButtonInteraction) => Promise<void>;
-
-const buttons = new Map<string, ButtonHandler>();
+import buttonsHandlers from './handlers/index.js';
 
 async function handleButton(interaction: ButtonInteraction) {
-  const handler = buttons.get(interaction.customId);
+  const handler = buttonsHandlers.get(interaction.customId);
 
   if (!handler) {
     logger.warn(`An button interaction handler doesn't have handler: ${interaction.customId}`);
@@ -19,6 +16,8 @@ async function handleButton(interaction: ButtonInteraction) {
 
     return;
   }
+
+  await handler(interaction);
 }
 
 export default handleButton;
